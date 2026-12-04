@@ -1,0 +1,31 @@
+skills/daytona/references/daytona-v2/python-sdk/sandboxes.md
+  s_14dac54079367f::t_b9bd94fa67c02c 99-111
+skills/daytona/references/daytona-v2/typescript-sdk/linux-sandboxes.md
+  s_14dac54079367f::t_5d832ded0443c4 672-684
+skills/daytona/references/daytona-v2/platform/billing.md
+  s_14dac54079367f::t_a3fb0358a99994 39
+skills/daytona/references/daytona-v2/go-sdk/linux-sandboxes.md
+  s_14dac54079367f::t_91c0d295034294 1111-1123
+skills/daytona/references/daytona-v2/python-sdk/linux-sandboxes.md
+  s_14dac54079367f::t_bc93970e86a4fa 674-686
+skills/daytona/references/daytona-v2/go-sdk/sandboxes.md
+  s_14dac54079367f::t_949acf8624febe 121-133
+skills/daytona/references/daytona-v2/typescript-sdk/sandboxes.md
+  s_14dac54079367f::t_8fe4f499b12905 99-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e6173fe50c3af32693566212a6a36666b20d869a",
+  "prompts": {},
+  "sessions": {
+    "s_14dac54079367f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bc1d8363-1092-45d8-8bed-ab4da20edd5e",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Nikola Radisic <radisicc@yahoo.com>"
+    }
+  }
+}
